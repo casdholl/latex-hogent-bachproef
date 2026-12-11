@@ -1,0 +1,40 @@
+%==============================================================================
+% Sjabloon onderzoeksvoorstel bachproef
+%==============================================================================
+% Gebaseerd op document class `hogent-article'
+% zie <https://github.com/HoGentTIN/latex-hogent-article>
+
+\documentclass{hogent-article}
+
+\addbibresource{voorstel.bib}
+
+\studyprogramme{Professionele bachelor toegepaste informatica}
+\course{Bachelorproef}
+\assignmenttype{Onderzoeksvoorstel}
+
+\academicyear{2026-2027} 
+
+\title{In welke mate kunnen graph engines en AI bijdragen aan een efficiëntere en inzichtelijkere analyse van ondernemingsgroepen, in vergelijking met een klassieke tabulaire/hiërarchische aanpak?
+}
+
+\author{Cas D'Hollander}
+\email{cas.dhollander@student.hogent.be}
+
+\supervisor[Co-promotor]{K. Coenye (VLAIO, \href{mailto:karel.coenye@vlaio.be}{karel.coenye@vlaio.be})}
+
+\specialisation{AI \& Data Engineering}
+\keywords{graph database, sql database, AI, VLAIO} %TODO: keywords herbekijken
+
+\begin{document}
+
+\begin{abstract}
+Deze bachelorproef onderzoekt in welke mate graph engines en AI een meerwaarde kunnen bieden voor het efficiënter en inzichtelijker analyseren van ondernemingsgroepen binnen het Vlaams Agentschap Innoveren & Ondernemen (VLAIO). Momenteel worden ondernemingsgroepen geïdentificeerd en geanalyseerd aan de hand van een klassieke tabulaire aanpak. In dit onderzoek wordt nagegaan of een graph based aanpak een flexibeler en performanter alternatief kan vormen. Hiervoor wordt een proof of concept ontwikkeld waarin ondernemingen en hun onderlinge relaties worden gemodelleerd als een graph model. Op basis hiervan worden complexe ondernemingsstructuren geïdentificeerd, gevisualiseerd en geanalyseerd, onder meer door kenmerken zoals omzet en tewerkstelling op groepsniveau te berekenen. Daarnaast wordt onderzocht hoe AI een bijdrage kan leveren aan het analyseren van de economische activiteiten van ondernemingsgroepen en het voorstellen van een representatieve NACE code. Ten slotte worden beide aanpakken vergeleken op het vlak van performantie, complexiteit, flexibiliteit en onderhoudbaarheid. Het uiteindelijke doel is om te bepalen of graph engines en AI een concrete meerwaarde kunnen bieden voor de huidige data-analyseprocessen van VLAIO en welke mogelijkheden dit biedt voor toekomstige toepassingen.
+\end{abstract}
+
+\tableofcontents
+
+\input{voorstel-inhoud}
+
+\printbibliography[heading=bibintoc]
+
+\end{document}
